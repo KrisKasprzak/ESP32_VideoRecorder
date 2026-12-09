@@ -23,6 +23,8 @@ Shown at the display's real size (320x240). The camera pictures are simulated.
 |---|---|
 | ![Live camera preview with Setup, file name, and REC](Images/03a_live_camera.png) | ![Recording: REC badge, file name, and STOP](Images/03b_recording.png) |
 
+https://github.com/KrisKasprzak/ESP32_VideoRecorder/blob/main/Images/03a_live_camera.png
+
 | SD card check at boot | SD card found |
 |---|---|
 | ![Checking SD card](Images/02a_sd_checking.png) | ![SD card found, free space shown](Images/02b_sd_card_ok.png) |
