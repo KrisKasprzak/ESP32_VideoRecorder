@@ -2,7 +2,7 @@
 
 A pocket video recorder built from an AI-Thinker ESP32-CAM and a 2.8" touch display. The live camera picture is shown on the screen. Tap **REC** to record a video to the microSD card (at the camera's full resolution by default), then tap **STOP** to save it. No WiFi or cloud is needed.
 
-YouTube Video COMING SOON
+YouTube Video https://youtu.be/RVpbia9NnyE
 
 ## Features
 
